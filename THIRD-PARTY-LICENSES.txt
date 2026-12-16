@@ -1,4 +1,19 @@
-創音 TronIn — third-party Rust crates bundled in the shipped binaries
+創音 TronIn — 第三方 Rust 套件授權聲明
+
+這份檔案列出創音程式裡用到的開源 Rust 套件，以及它們的著作權聲明和授權全文。
+（macOS：引擎；Windows：輸入法本體、背景引擎、創音設定。）
+
+全部都是寬鬆授權（MIT、Apache-2.0、BSD、Zlib、ISC、Unicode-3.0、Unlicense），可以自由使用與
+散布，只要附上原作者的著作權聲明 —— 這份檔案就是為此而附。self_cell 是「Apache-2.0 或 GPL-2.0」
+雙授權，創音採用 Apache-2.0。創音設定程式內嵌的 egui 預設字型（Ubuntu-Light、Hack、Noto Emoji）
+分別採 Ubuntu Font Licence 1.0、MIT + Bitstream Vera、SIL OFL 1.1。沒有任何套件以 GPL/LGPL/AGPL
+授權使用。授權全文依原文（英文）收錄，未翻譯。
+
+下面先列出每個套件的名稱、版本、授權與原始碼位置，再收錄授權全文（相同全文只列一次）。
+
+────────────────────────────────────────────────────────────────────────
+
+Third-party Rust crates bundled in the shipped binaries
 (macOS: tronin worker + in-process engine; Windows: TSF DLL, tronin-worker.exe, tronin-settings.exe)
 
 All are under permissive licenses (MIT / Apache-2.0 / BSD / Zlib / ISC / Unicode-3.0 / Unlicense;
