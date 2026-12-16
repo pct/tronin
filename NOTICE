@@ -59,9 +59,8 @@ permissively-licensed sources below; none is GPL/LGPL/AGPL. Free to use and redi
 
 引擎與 Windows 版以 Rust 撰寫，靜態連結了一些開源套件（serde_json、unicode-normalization、
 windows-rs、egui 等），全部是寬鬆授權：MIT、Apache-2.0、BSD、Zlib、ISC、Unicode-3.0、
-Unlicense（self_cell 為「Apache-2.0 或 GPL-2.0」雙授權，創音採 Apache-2.0）。Windows 設定程式
-另內嵌 egui 的預設字型：Ubuntu-Light（Ubuntu Font Licence 1.0）、Hack（MIT + Bitstream Vera）、
-Noto Emoji（SIL OFL 1.1）。每個套件的著作權聲明與授權全文見 THIRD-PARTY-LICENSES.txt，
+Unlicense（self_cell 為「Apache-2.0 或 GPL-2.0」雙授權，創音採 Apache-2.0）。程式不內附字型，
+Windows 設定程式用系統的微軟正黑體／Segoe UI。每個套件的著作權聲明與授權全文見 THIRD-PARTY-LICENSES.txt，
 也隨 App 附上（macOS 在 App 的 Contents/Resources，Windows 在安裝資料夾的 Data\）。
 
 ────────────────────────────────────────────────────────────────────────
