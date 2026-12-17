@@ -1,44 +1,90 @@
-# 創音 TronIn
+<p align="center">
+  <a href="https://tronin.1tron.ai"><img src="images/banner.png" width="760" alt="創音 TronIn — 中英免切換的注音輸入法，支援 macOS 與 Windows"></a>
+</p>
 
-**中英免切換**的注音輸入法（**大千**鍵盤），支援 **macOS** 與 **Windows**（測試版）。打中文直接打注音、打英文直接打英文，不用切換。**完全離線、不連雲端、不上傳任何打字內容。**
+<h1 align="center">創音 TronIn</h1>
 
-🌐 官方網站：**<https://tronin.1tron.ai>**
+<p align="center">
+  <b>中英免切換</b>的注音輸入法（大千鍵盤）<br>
+  打中文直接打注音，打英文直接打英文，不用切換。
+</p>
 
-## 下載安裝（macOS）
+<p align="center">
+  <a href="https://github.com/pct/tronin/releases/latest"><img src="https://img.shields.io/github/v/release/pct/tronin?label=%E6%9C%80%E6%96%B0%E7%89%88&color=D33A1F" alt="最新版"></a>
+  <img src="https://img.shields.io/badge/macOS-13%2B%20%C2%B7%20Apple%20Silicon-1A2030" alt="macOS 13 以上，Apple 晶片">
+  <img src="https://img.shields.io/badge/Windows-10%20%2F%2011%20%E6%B8%AC%E8%A9%A6%E7%89%88-0A6E7A" alt="Windows 10 / 11 測試版">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-6b7280" alt="MIT 授權"></a>
+</p>
 
-1. 到 **[Releases](../../releases/latest)** 下載最新的 **`TronIn-x.y.z.pkg`**（已 Apple 公證，安裝零警告）
-2. **按兩下 .pkg** 安裝（裝在你自己的 `~/Library/Input Methods`，不需要管理者密碼）
-3. **系統設定 ▸ 鍵盤 ▸ 輸入來源 ▸ 編輯…／＋** ▸ 繁體中文 ▸ **創音** ▸ 加入
-4. **Ctrl + Space**（或選單列的輸入法選單）切到創音，開始打字
+<p align="center">
+  <a href="https://github.com/pct/tronin/releases/latest/download/TronIn.pkg"><b>下載 Mac 版</b></a>　·　
+  <a href="https://github.com/pct/tronin/releases/latest/download/TronIn-Setup.exe"><b>下載 Windows 測試版</b></a>　·　
+  <a href="https://tronin.1tron.ai">官方網站</a>　·　
+  <a href="https://tronin.1tron.ai/manual">使用手冊</a>
+</p>
 
-> 加入後若看不到「創音」，再登出重新登入一次即可（macOS 對輸入法清單有快取）。
+## 中英混著打，不用切
 
-安裝後創音每天自動檢查一次新版；有新版時，輸入法選單會出現下載提示，點一下就能更新。
+<p align="center">
+  <img src="images/demo.gif" width="760" alt="示意動畫：連續打出「我這邊 review 完，就 merge 進 main」，中英文自動判斷，完全沒有切換輸入法">
+</p>
+<p align="center"><sub>示意動畫：一句話裡中英來回六次，一次都沒有切換輸入法。</sub></p>
 
-## 下載安裝（Windows 測試版）
+- **中英自動判斷**：注音能拼成中文就出中文，拼不成就當英文。
+- **愈用愈懂你**：記住你常打的詞和選過的字，只存在你的電腦。
+- **打字內容不外傳**：不連雲端、不上傳，也沒有廣告。
+- **標準注音手感**：大千鍵位，空白鍵、選字都照你習慣的方式。
 
-Windows 版和 Mac 版用同一顆引擎，中英免切換的判斷完全一樣。支援 Windows 10 / 11。
+## 設定畫面
 
-1. 到 **[Releases](../../releases/latest)** 下載 **`TronIn-Setup.exe`**
-2. 執行安裝程式。若跳出「Windows 已保護您的電腦」，點 **「其他資訊」→「仍要執行」**
-   （安裝程式沒有數位簽章：作者自己不用 Windows，也不想每年繳約 15,000 元買程式碼簽章憑證）
-3. 按 **Windows 鍵 + 空白鍵** 切到創音
-   （清單裡沒有的話：設定 ▸ 時間與語言 ▸ 語言與地區 ▸ 中文（台灣）▸ 語言選項 ▸ 新增鍵盤 ▸ 創音 TronIn）
+<p align="center">
+  <img src="images/settings.png" width="760" alt="創音設定的「輸入」頁：語音輸入、自動空格、符號預設，下方有試打區">
+</p>
+<p align="center"><sub>Mac 版的設定視窗；Windows 版也有自己的「創音設定」。</sub></p>
 
-設定在開始功能表搜尋「**創音設定**」。工作列上的「中」點一下切成英文模式（變成「英」），按右鍵開設定。
-安裝後創音每天自動檢查一次新版，有新版會打開設定的「更新」頁提醒。測試版遇到問題，歡迎到 **[Issues](../../issues)** 回報（哪個程式、打了什麼、出現什麼）。
+## 安裝：macOS
+
+1. 下載 **[TronIn.pkg](https://github.com/pct/tronin/releases/latest/download/TronIn.pkg)**（已通過 Apple 公證），按兩下安裝，不需要管理者密碼。
+2. 到 **系統設定 ▸ 鍵盤 ▸ 輸入方式 ▸ 編輯…**，按 **＋** ▸ 繁體中文 ▸ **創音** ▸ 加入。
+3. 按 **Ctrl + 空白鍵** 切到創音，開始打字。
+
+<p align="center">
+  <img src="images/mac-add.png" width="460" alt="在輸入方式裡選繁體中文，加入「創音（英/注音）」">
+</p>
+
+> 清單裡看不到「創音」時，登出再登入一次就會出現。一步一圖的說明：**[Mac 安裝教學](https://tronin.1tron.ai/guide)**
+
+## 安裝：Windows 測試版
+
+支援 Windows 10 / 11（64 位元），和 Mac 版用同一顆引擎。
+
+1. 下載並執行 **[TronIn-Setup.exe](https://github.com/pct/tronin/releases/latest/download/TronIn-Setup.exe)**。
+2. 若跳出「Windows 已保護您的電腦」，點 **「其他資訊」→「仍要執行」**。這是因為安裝程式沒有買數位簽章（每年約 15,000 元）。
+3. 按 **Windows 鍵 + 空白鍵** 切到創音。
+
+> 更新後如果新功能沒出現，把正在用的程式關掉重開就好。加入鍵盤、Shift 沒反應、移除等說明：**[Windows 教學](https://tronin.1tron.ai/guide/windows)**
+
+兩個版本每天都會檢查一次新版，有新版會提醒你，可以在設定裡關掉。
 
 ## 怎麼用
 
-- **中英不用切換**：注音能拼成中文就出中文，拼不成就自動當英文。
-- **空白鍵**：還沒標聲調時補一聲，已經有聲調時送出。
-- **選字**：按 →／↓／Tab 打開選字視窗，再用方向鍵、1–9 或滑鼠選字，Enter 確定，Esc 關閉。
-- **回頭改字**：打字途中按 ← 把游標移到要改的字，按 ↓ 換字、按 Backspace 刪字。
-- **符號**：按符號鍵會跳出中文符號選單（繼續打字就自動送出預設符號）；`~` 打開完整符號表；要半形符號，按住 ⌥ 再按符號鍵直接輸出。
-- **聯想詞**：送出一個字後按 Tab，會帶出常用詞和你常打的句子。
-- **Tab 還給程式**：英文打到一半按 Tab，字直接送出、Tab 交還給程式 — 終端機的自動補完照常能用。
-- **單擊 Shift 切英文模式**：想整段打純英文時，到「設定 ▸ 輸入」打開（左 Shift／右 Shift 自選，預設關閉）；單擊進英文模式，再單擊切回注音。
-- **設定**（macOS：輸入法選單 ▸ 設定…；Windows：開始功能表「創音設定」）：符號全形／半形、打繁出簡、提示、領域詞包，以及管理你的詞庫、快捷文字本與學習資料。
+| 想做什麼 | 怎麼按 |
+|---|---|
+| 一聲／送出 | **空白鍵**：還沒標聲調時補一聲，已經有聲調時送出 |
+| 選字 | **→ ↓ Tab** 打開選字窗，用方向鍵、1–9 或滑鼠選，**Enter** 確定，**Esc** 關閉 |
+| 回頭改字 | 打字途中按 **←** 移到要改的字，**↓** 換字，**Backspace** 刪字 |
+| 切換英文模式 | **單擊左 Shift**，再按一次切回注音；可在「設定 ▸ 輸入」改成右 Shift 或關閉 |
+| 中文標點 | 按符號鍵跳出選單，繼續打字就自動送出預設的那個 |
+| 完整符號表 | **~** |
+| 半形符號 | Mac 按住 **⌥ Option** 再按符號鍵；也可以在設定改成預設半形 |
+| 聯想詞 | 送出一個字後按 **Tab** |
+| 語音輸入（Mac） | 到設定打開後，按兩下 **Control** 開始講 |
+
+英文打到一半按 Tab 會交還給程式，終端機的自動補完照常能用。
+
+## 問題回報
+
+請到 **[Issues](../../issues)** 告訴我們：創音版本、系統版本、在哪個程式裡打字、按了什麼、看到什麼。
 
 ## 隱私
 
