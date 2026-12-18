@@ -13,12 +13,14 @@
   <a href="https://github.com/pct/tronin/releases/latest"><img src="https://img.shields.io/github/v/release/pct/tronin?label=%E6%9C%80%E6%96%B0%E7%89%88&color=D33A1F" alt="最新版"></a>
   <img src="https://img.shields.io/badge/macOS-13%2B%20%C2%B7%20Apple%20Silicon-1A2030" alt="macOS 13 以上，Apple 晶片">
   <img src="https://img.shields.io/badge/Windows-10%20%2F%2011%20%E6%B8%AC%E8%A9%A6%E7%89%88-0A6E7A" alt="Windows 10 / 11 測試版">
+  <img src="https://img.shields.io/badge/Linux-Ubuntu%20%2F%20Arch%20%E6%B8%AC%E8%A9%A6%E7%89%88-5B4A8B" alt="Linux Ubuntu / Arch 測試版">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-6b7280" alt="MIT 授權"></a>
 </p>
 
 <p align="center">
   <a href="https://github.com/pct/tronin/releases/latest/download/TronIn.pkg"><b>下載 Mac 版</b></a>　·　
   <a href="https://github.com/pct/tronin/releases/latest/download/TronIn-Setup.exe"><b>下載 Windows 測試版</b></a>　·　
+  <a href="#安裝linux-測試版"><b>Linux 測試版</b></a>　·　
   <a href="https://tronin.1tron.ai">官方網站</a>　·　
   <a href="https://tronin.1tron.ai/manual">使用手冊</a>
 </p>
@@ -64,7 +66,19 @@
 
 > 更新後如果新功能沒出現，把正在用的程式關掉重開就好。加入鍵盤、Shift 沒反應、移除等說明：**[Windows 教學](https://tronin.1tron.ai/guide/windows)**
 
-兩個版本每天都會檢查一次新版，有新版會提醒你，可以在設定裡關掉。
+## 安裝：Linux 測試版
+
+支援 Ubuntu 26.04 和 Arch（amd64、arm64）；桌面可以是 GNOME（IBus），或 Sway、Hyprland。打開終端機貼上一行：
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/pct/tronin/master/linux/install.sh | bash
+```
+
+腳本內容就在 [`linux/install.sh`](linux/install.sh)：從這個 repo 的 Releases 下載最新的 Linux 版、用 sha256 驗證後安裝；GNOME 會自動加入輸入來源，Sway / Hyprland 會先問過你才改設定檔。**要更新就再跑一次同一行。**第一次裝好請登出再登入，之後按 **Super + 空白鍵** 切到創音。
+
+> 不想用一行指令、或要手動安裝：**[Linux 教學](https://tronin.1tron.ai/guide/linux)**
+
+Mac 和 Windows 版每天都會檢查一次新版，有新版會提醒你，可以在設定裡關掉。
 
 ## 怎麼用
 
